@@ -5,7 +5,7 @@ There are two methods for running the `scallopr` functions.
 
 The following functions should be run in order:
 
-`clean_tow()`  
-`clean_bed()`  
+`tows <- clean_tow(events_data)`  
+`beds <- clean_bed()`  
 `clean_catch()`  
 `clean_awl()`
