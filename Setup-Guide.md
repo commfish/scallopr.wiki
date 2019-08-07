@@ -12,7 +12,7 @@ YEAR <- 2019
 `awl_data <- read_csv(paste0("data/", YEAR, "/ScalShellTableData_CruiseXXXX.csv"))`  
 `mtwt_data <- read_csv(paste0("data/", YEAR, "/ScalMeatTableData_CruiseXXXX.csv"))`  
 
-`# extract data  ----`
+`# extract data  ----`  
 `tows <- f_tow_df(events_data)`  
 `beds <- f_bed_df(area, tows)`  
 `scal_catch <- f_catch_df(catch_data, tows, YEAR)`  
@@ -29,15 +29,15 @@ YEAR <- 2019
 `f_worm_tbl(scal_awl, tows)`  
 `f_blister_tbl(scal_awl, tows)`  
 
-`# figures ----`
-`f_plot_catch_rate(scal_catch, tows, YEAR)`
+`# figures ----`  
+`f_plot_catch_rate(scal_catch, tows, YEAR)`  
 
-`# Function for plotting abundance (abundance = TRUE) or biomass estimates`
-`f_plot_scal_est(abund_est, abundance = TRUE, YEAR)`
-`f_plot_scal_est(biom_est, abundance = FALSE, YEAR)`
+`# Function for plotting abundance (abundance = TRUE) or biomass estimates`  
+`f_plot_scal_est(abund_est, abundance = TRUE, YEAR)`  
+`f_plot_scal_est(biom_est, abundance = FALSE, YEAR)`  
 
-`f_plot_size_dist(scal_awl, scal_catch, tows, YEAR)`
-`f_plot_mwt_rwt(scal_awl, tows, Districts, YEAR)`
+`f_plot_size_dist(scal_awl, scal_catch, tows, YEAR)`  
+`f_plot_mwt_rwt(scal_awl, tows, Districts, YEAR)`  
 `f_plot_mwt_sh(scal_awl, tows, Districts, YEAR)`
 
 
