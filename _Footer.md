@@ -1,1 +1,1 @@
-[Home](https://github.com/commfish/scallopr/wiki) | [About](https://github.com/commfish) | [Project](https://github.com/commfish/scallopr) | Setup Guide | Technical Docs | 
+[Home](https://github.com/commfish/scallopr/wiki) | [About](https://github.com/commfish) | [Project](https://github.com/commfish/scallopr) | [Setup Guide](https://github.com/commfish/scallopr/wiki/Setup-Guide) | [Technical Docs](https://github.com/commfish/scallopr/wiki/Technical-Docs) | 
