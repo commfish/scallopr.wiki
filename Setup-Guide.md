@@ -3,8 +3,8 @@ This is how you setup the project workspace
 `devtools::install.github("commfish/scallopr")`  
 `library(scallopr)`
 
-# Constants for survey year----
-YEAR <- 2019
+`# Constants for survey year ----`  
+YEAR <- 2019  
 
 `# data ----`  
 `events_data <- read_csv(paste0("data/", YEAR, "/HaulTableData_CruiseXXXX.csv"))`  
